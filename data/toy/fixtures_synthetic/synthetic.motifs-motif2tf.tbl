@@ -1,0 +1,201 @@
+#motif_id	gene_name	motif_similarity_qvalue	orthologous_identity	description
+synthetic_motif_0000	ZNF354C	0.0	1.0	gene is directly annotated
+synthetic_motif_0001	KLF12	0.0	1.0	gene is directly annotated
+synthetic_motif_0002	ZNF143	0.0	1.0	gene is directly annotated
+synthetic_motif_0003	ZIC2	0.0	1.0	gene is directly annotated
+synthetic_motif_0004	ZNF274	0.0	1.0	gene is directly annotated
+synthetic_motif_0005	SP2	0.0	1.0	gene is directly annotated
+synthetic_motif_0006	ZBTB7A	0.0	1.0	gene is directly annotated
+synthetic_motif_0007	BCL6B	0.0	1.0	gene is directly annotated
+synthetic_motif_0008	ZBTB49	0.0	1.0	gene is directly annotated
+synthetic_motif_0009	ZIC1	0.0	1.0	gene is directly annotated
+synthetic_motif_0010	ZNF232	0.0	1.0	gene is directly annotated
+synthetic_motif_0011	ZNF282	0.0	1.0	gene is directly annotated
+synthetic_motif_0012	ZNF410	0.0	1.0	gene is directly annotated
+synthetic_motif_0013	ZSCAN16	0.0	1.0	gene is directly annotated
+synthetic_motif_0014	ZNF524	0.0	1.0	gene is directly annotated
+synthetic_motif_0015	ZNF713	0.0	1.0	gene is directly annotated
+synthetic_motif_0016	ZNF75A	0.0	1.0	gene is directly annotated
+synthetic_motif_0017	ZSCAN4	0.0	1.0	gene is directly annotated
+synthetic_motif_0018	ZNF200	0.0	1.0	gene is directly annotated
+synthetic_motif_0019	SNAI2	0.0	1.0	gene is directly annotated
+synthetic_motif_0020	KLF1	0.0	1.0	gene is directly annotated
+synthetic_motif_0021	BCL6	0.0	1.0	gene is directly annotated
+synthetic_motif_0022	EGR2	0.0	1.0	gene is directly annotated
+synthetic_motif_0023	OVOL2	0.0	1.0	gene is directly annotated
+synthetic_motif_0024	GFI1	0.0	1.0	gene is directly annotated
+synthetic_motif_0025	GFI1B	0.0	1.0	gene is directly annotated
+synthetic_motif_0026	KLF11	0.0	1.0	gene is directly annotated
+synthetic_motif_0027	WT1	0.0	1.0	gene is directly annotated
+synthetic_motif_0028	ZNF655	0.0	1.0	gene is directly annotated
+synthetic_motif_0029	FOXC1	0.0	1.0	gene is directly annotated
+synthetic_motif_0030	ARX	0.0	1.0	gene is directly annotated
+synthetic_motif_0031	VSX1	0.0	1.0	gene is directly annotated
+synthetic_motif_0032	CRX	0.0	1.0	gene is directly annotated
+synthetic_motif_0033	PBX4	0.0	1.0	gene is directly annotated
+synthetic_motif_0034	PHOX2B	0.0	1.0	gene is directly annotated
+synthetic_motif_0035	VAX2	0.0	1.0	gene is directly annotated
+synthetic_motif_0036	VSX2	0.0	1.0	gene is directly annotated
+synthetic_motif_0037	MSX2	0.0	1.0	gene is directly annotated
+synthetic_motif_0038	ESX1	0.0	1.0	gene is directly annotated
+synthetic_motif_0039	HOXD13	0.0	1.0	gene is directly annotated
+synthetic_motif_0040	NKX2-8	0.0	1.0	gene is directly annotated
+synthetic_motif_0041	VENTX	0.0	1.0	gene is directly annotated
+synthetic_motif_0042	HESX1	0.0	1.0	gene is directly annotated
+synthetic_motif_0043	PITX2	0.0	1.0	gene is directly annotated
+synthetic_motif_0044	PROP1	0.0	1.0	gene is directly annotated
+synthetic_motif_0045	ISX	0.0	1.0	gene is directly annotated
+synthetic_motif_0046	NKX2-5	0.0	1.0	gene is directly annotated
+synthetic_motif_0047	SIX6	0.0	1.0	gene is directly annotated
+synthetic_motif_0048	HOXC4	0.0	1.0	gene is directly annotated
+synthetic_motif_0049	HOXB7	0.0	1.0	gene is directly annotated
+synthetic_motif_0050	PAX6	0.0	1.0	gene is directly annotated
+synthetic_motif_0051	PAX7	0.0	1.0	gene is directly annotated
+synthetic_motif_0052	PAX4	0.0	1.0	gene is directly annotated
+synthetic_motif_0053	PAX3	0.0	1.0	gene is directly annotated
+synthetic_motif_0054	POU4F3	0.0	1.0	gene is directly annotated
+synthetic_motif_0055	POU6F2	0.0	1.0	gene is directly annotated
+synthetic_motif_0056	POU3F4	0.0	1.0	gene is directly annotated
+synthetic_motif_0057	NR1H4	0.0	1.0	gene is directly annotated
+synthetic_motif_0058	NR2E3	0.0	1.0	gene is directly annotated
+synthetic_motif_0059	POU2F1	0.0	1.0	gene is directly annotated
+synthetic_motif_0060	RBPJ	0.0	1.0	gene is directly annotated
+synthetic_motif_0061	FOXP1	0.0	1.0	gene is directly annotated
+synthetic_motif_0062	MAX	0.0	1.0	gene is directly annotated
+synthetic_motif_0063	PHF1	0.0	1.0	gene is directly annotated
+synthetic_motif_0064	MTF2	0.0	1.0	gene is directly annotated
+synthetic_motif_0065	BCL11A	0.0	1.0	gene is directly annotated
+synthetic_motif_0066	BCL11B	0.0	1.0	gene is directly annotated
+synthetic_motif_0067	FOXN2	0.0	1.0	gene is directly annotated
+synthetic_motif_0068	FOXR1	0.0	1.0	gene is directly annotated
+synthetic_motif_0069	SOX4	0.0	1.0	gene is directly annotated
+synthetic_motif_0070	SOHLH2	0.0	1.0	gene is directly annotated
+synthetic_motif_0071	ZSCAN29	0.0	1.0	gene is directly annotated
+synthetic_motif_0072	PLAGL2	0.0	1.0	gene is directly annotated
+synthetic_motif_0073	VEZF1	0.0	1.0	gene is directly annotated
+synthetic_motif_0074	ZBTB44	0.0	1.0	gene is directly annotated
+synthetic_motif_0075	CENPBD1	0.0	1.0	gene is directly annotated
+synthetic_motif_0076	TIGD1	0.0	1.0	gene is directly annotated
+synthetic_motif_0077	CXXC5	0.0	1.0	gene is directly annotated
+synthetic_motif_0078	FOXN3	0.0	1.0	gene is directly annotated
+synthetic_motif_0079	HDX	0.0	1.0	gene is directly annotated
+synthetic_motif_0080	DUXA	0.0	1.0	gene is directly annotated
+synthetic_motif_0081	MSANTD3	0.0	1.0	gene is directly annotated
+synthetic_motif_0082	ZZZ3	0.0	1.0	gene is directly annotated
+synthetic_motif_0083	LCORL	0.0	1.0	gene is directly annotated
+synthetic_motif_0084	NFATC4	0.0	1.0	gene is directly annotated
+synthetic_motif_0085	CUX2	0.0	1.0	gene is directly annotated
+synthetic_motif_0086	CUX1	0.0	1.0	gene is directly annotated
+synthetic_motif_0087	DLX3	0.0	1.0	gene is directly annotated
+synthetic_motif_0088	LHX9	0.0	1.0	gene is directly annotated
+synthetic_motif_0089	POU5F1B	0.0	1.0	gene is directly annotated
+synthetic_motif_0090	NFATC2	0.0	1.0	gene is directly annotated
+synthetic_motif_0091	ZFHX3	0.0	1.0	gene is directly annotated
+synthetic_motif_0092	KDM2B	0.0	1.0	gene is directly annotated
+synthetic_motif_0093	KMT2A	0.0	1.0	gene is directly annotated
+synthetic_motif_0094	DNMT1	0.0	1.0	gene is directly annotated
+synthetic_motif_0095	TET1	0.0	1.0	gene is directly annotated
+synthetic_motif_0096	DMRT3	0.0	1.0	gene is directly annotated
+synthetic_motif_0097	DMRT1	0.0	1.0	gene is directly annotated
+synthetic_motif_0098	DMRTA2	0.0	1.0	gene is directly annotated
+synthetic_motif_0099	DMRT2	0.0	1.0	gene is directly annotated
+synthetic_motif_0000	ZNF354C	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0001	KLF12	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0002	ZNF143	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0003	ZIC2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0004	ZNF274	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0005	SP2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0006	ZBTB7A	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0007	BCL6B	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0008	ZBTB49	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0009	ZIC1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0010	ZNF232	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0011	ZNF282	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0012	ZNF410	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0013	ZSCAN16	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0014	ZNF524	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0015	ZNF713	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0016	ZNF75A	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0017	ZSCAN4	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0018	ZNF200	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0019	SNAI2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0020	KLF1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0021	BCL6	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0022	EGR2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0023	OVOL2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0024	GFI1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0025	GFI1B	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0026	KLF11	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0027	WT1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0028	ZNF655	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0029	FOXC1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0030	ARX	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0031	VSX1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0032	CRX	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0033	PBX4	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0034	PHOX2B	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0035	VAX2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0036	VSX2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0037	MSX2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0038	ESX1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0039	HOXD13	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0040	NKX2-8	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0041	VENTX	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0042	HESX1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0043	PITX2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0044	PROP1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0045	ISX	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0046	NKX2-5	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0047	SIX6	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0048	HOXC4	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0049	HOXB7	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0050	PAX6	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0051	PAX7	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0052	PAX4	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0053	PAX3	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0054	POU4F3	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0055	POU6F2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0056	POU3F4	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0057	NR1H4	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0058	NR2E3	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0059	POU2F1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0060	RBPJ	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0061	FOXP1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0062	MAX	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0063	PHF1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0064	MTF2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0065	BCL11A	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0066	BCL11B	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0067	FOXN2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0068	FOXR1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0069	SOX4	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0070	SOHLH2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0071	ZSCAN29	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0072	PLAGL2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0073	VEZF1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0074	ZBTB44	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0075	CENPBD1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0076	TIGD1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0077	CXXC5	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0078	FOXN3	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0079	HDX	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0080	DUXA	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0081	MSANTD3	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0082	ZZZ3	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0083	LCORL	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0084	NFATC4	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0085	CUX2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0086	CUX1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0087	DLX3	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0088	LHX9	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0089	POU5F1B	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0090	NFATC2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0091	ZFHX3	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0092	KDM2B	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0093	KMT2A	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0094	DNMT1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0095	TET1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0096	DMRT3	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0097	DMRT1	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0098	DMRTA2	0.0	1.0	gene is orthologous to a gene that is directly annotated
+synthetic_motif_0099	DMRT2	0.0	1.0	gene is orthologous to a gene that is directly annotated

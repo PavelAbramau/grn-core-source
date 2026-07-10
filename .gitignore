@@ -13,6 +13,11 @@ results/
 # Intermediate work copies under results_control (committed controls live at top level)
 results_control/_work/
 
+# Large binary control artifacts (only TSV/txt controls are committed)
+results_control/*.h5mu
+results_control/*.h5ad
+results_control/*.hdf5
+
 # Large binary fixtures — copy from grn-core-wrapper/data/fixtures/ or regenerate
 data/fixtures/*.h5mu
 data/fixtures/*.h5ad
