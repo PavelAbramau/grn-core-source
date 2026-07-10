@@ -1,0 +1,21 @@
+# environment/requirements.txt
+numpy
+pandas
+scipy
+scikit-learn
+anndata
+mudata
+scanpy
+pyranges
+networkx
+numba
+tqdm
+joblib
+h5py
+attrs
+arboreto
+pyscenic
+gseapy
+setuptools<81
+git+https://github.com/aertslab/pycistarget.git
+git+https://github.com/aertslab/pycisTopic.git

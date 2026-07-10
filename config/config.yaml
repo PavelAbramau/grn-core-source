@@ -1,0 +1,7 @@
+n_cpu: 4
+fixtures:
+  multiome_mudata: "data/fixtures/combined_GEX_ACC_mudata.h5mu"      # confirm vs `ls data/fixtures/`
+  tf_names: "data/fixtures/tf_names.txt"
+  search_space: "data/fixtures/search_space.tsv"
+  cistromes_direct: "data/fixtures/cistromes_direct.h5ad"
+  cistromes_extended: "data/fixtures/cistromes_extended.h5ad"

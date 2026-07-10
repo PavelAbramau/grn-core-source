@@ -1,0 +1,42 @@
+# Local smoke-test configuration for scripts/run_full_pipeline_baseline.py.
+#
+# Points at a tiny SYNTHETIC cisTarget-format database (see
+# scripts/make_synthetic_motif_db.py) instead of the real ~46GB hg38 SCREEN
+# database, which doesn't fit on this machine's free disk. Confirms the CLI
+# steps and result-copying logic run end-to-end; results are NOT scientifically
+# meaningful. For a real run, use config/hpc.yaml on the cluster.
+
+species: hsapiens          # short form, used by download_genome_annotations
+species_long: homo_sapiens # long form, used by motif_enrichment_cistarget
+assembly: hg38
+
+tf_list: scenicplus/resources/allTFs_hg38.txt
+
+motif_rankings_db: data/toy/fixtures_synthetic/synthetic.regions_vs_motifs.rankings.feather
+motif_scores_db: data/toy/fixtures_synthetic/synthetic.regions_vs_motifs.scores.feather
+motif2tf_tbl: data/toy/fixtures_synthetic/synthetic.motifs-motif2tf.tbl
+
+rna_loom: data/toy/toy_fibroblasts.loom
+atac_cistopic_pickle: data/toy/toy_fibroblasts_atac_cistopic.pkl
+
+work_dir: results_control/_work
+results_control_dir: results_control
+
+n_cpu: 2
+
+# Default (0.005) caps enrichment at the top 0.5% of the ranking, sized for
+# real multi-million-region genome-wide databases. Our synthetic database's
+# foreground (toy) region set is ~24% of its whole universe, so the default
+# would make real enrichment mathematically unreachable -- see
+# make_synthetic_motif_db.py for the designed-in enrichment this needs to
+# actually recover.
+auc_threshold: 0.3
+# Must be > auc_threshold with margin: run_ctx() converts this fraction to a
+# raw region count via int() truncation, while the auc_threshold-derived
+# cutoff it's checked against uses round() -- equal values off-by-one and
+# trip ctxcore's internal assertion.
+rank_threshold: 0.35
+
+# Default (10) is unreachable at toy scale since the chr21-restricted ATAC
+# side only links ~26 of 3340 toy genes to any region at all.
+min_target_genes: 1

@@ -1,0 +1,11 @@
+name: grn_core_source
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11.8
+  - pybedtools=0.9.1
+  - datrie
+  - bedtools=2.31.1
+  - snakemake=8.5.5
+  - pip

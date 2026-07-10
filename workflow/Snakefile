@@ -1,0 +1,58 @@
+configfile: "config/config.yaml"
+
+rule all:
+    input:
+        "results/eRegulons_direct.tsv",
+        "results/eRegulons_extended.tsv",
+        "results/AUCell_direct.h5mu",
+        "results/AUCell_extended.h5mu",
+
+rule tf_gene_linking:
+    input:
+        multiome_mudata=config["fixtures"]["multiome_mudata"],
+        tf_names=config["fixtures"]["tf_names"],
+    output:
+        "results/tf_to_gene.tsv"
+    params:
+        temp_dir="results/tmp",
+        method="GBM",
+        seed=666,
+    threads: config.get("n_cpu", 2)
+    script:
+        "../scripts/run_tf_to_gene.py"
+
+rule region_gene_linking:
+    input:
+        multiome_mudata=config["fixtures"]["multiome_mudata"],
+        search_space=config["fixtures"]["search_space"],
+    output:
+        "results/region_to_gene.tsv"
+    params:
+        temp_dir="results/tmp",
+    threads: config.get("n_cpu", 2)
+    script:
+        "../scripts/run_region_to_gene.py"
+
+
+rule grn_builder:
+    input:
+        tf_to_gene="results/tf_to_gene.tsv",
+        region_to_gene="results/region_to_gene.tsv",
+        cistromes=lambda wc: config["fixtures"][f"cistromes_{wc.variant}"],
+    output:
+        "results/eRegulons_{variant}.tsv"
+    params:
+        temp_dir="results/tmp",
+    threads: config.get("n_cpu", 2)
+    script:
+        "../scripts/run_grn_builder.py"
+
+rule eregulon_auc:
+    input:
+        multiome_mudata=config["fixtures"]["multiome_mudata"],
+        eregulons="results/eRegulons_{variant}.tsv",
+    output:
+        "results/AUCell_{variant}.h5mu"
+    threads: config.get("n_cpu", 2)
+    script:
+        "../scripts/run_eregulon_auc.py"
